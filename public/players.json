@@ -1,0 +1,123 @@
+[
+    {
+      "player-image": "https://i.ibb.co.com/8nZnt6TF/images-1.jpg",
+      "player-name": "Shakib Al Hasan",
+      "player-country": "Bangladesh",
+      "playing-role": "All-rounder",
+      "rating": 9.5,
+      "batting-style": "Left-handed",
+      "bowling-style": "Slow left-arm orthodox",
+      "price": "8234,00 USD"  
+    },
+    {
+      "player-image": "https://i.ibb.co.com/Pvz7d0QC/wwwbssnewsnet-image-233638-1735228929-20241227091857.jpg",
+      "player-name": "Mustafizur Rahman",
+      "player-country": "Bangladesh",
+      "playing-role": "Bowler",
+      "rating": 8.7,
+      "batting-style": "Left-handed",
+      "bowling-style": "Left-arm fast medium",
+      "price": "213,909 USD"  
+    },
+    {
+      "player-image": "https://i.ibb.co.com/B533mbkv/images-2.jpg",
+      "player-name": "Tamim Iqbal",
+      "player-country": "Bangladesh",
+      "playing-role": "Opening batter",
+      "rating": 8.9,
+      "batting-style": "Left-handed",
+      "bowling-style": "N/A",
+      "price": "875,233 USD" 
+    },
+    {
+      "player-image": "https://i.ibb.co.com/rGbJSVKm/gettyimages-1289461335-612x612.jpg",
+      "player-name": "Litton Das",
+      "player-country": "Bangladesh",
+      "playing-role": "Wicketkeeper-batter",
+      "rating": 8.3,
+      "batting-style": "Right-handed",
+      "bowling-style": "N/A",
+      "price": "987,000 USD"
+    },
+    {
+      "player-image": "https://i.ibb.co.com/GQ2vVqLP/gettyimages-2200102917-612x612.jpg",
+      "player-name": "Mahedi Hasan",
+      "player-country": "Bangladesh",
+      "playing-role": "All-rounder",
+      "rating": 8.0,
+      "batting-style": "Right-handed",
+      "bowling-style": "Right-arm off break",
+      "price": "213,123 USD"
+    },
+    {
+      "player-image": "https://i.ibb.co.com/4nPPwJcq/images-3.jpg",
+      "player-name": "Taskin Ahmed",
+      "player-country": "Bangladesh",
+      "playing-role": "Bowler",
+      "rating": 8.4,
+      "batting-style": "Right-handed",
+      "bowling-style": "Right-arm fast medium",
+      "price": "123,000 USD"
+    },
+    {
+      "player-image": "https://i.ibb.co.com/GQ2vVqLP/gettyimages-2200102917-612x612.jpg",
+      "player-name": "Tanzid Hasan Tamim",
+      "player-country": "Bangladesh",
+      "playing-role": "Batter",
+      "rating": 8.2,
+      "batting-style": "Left-handed",
+      "bowling-style": "N/A",
+      "price": "982,000 USD"
+    },
+    {
+      "player-image": "https://i.ibb.co.com/Zz64cdxm/image-264932-1745155703.jpg",
+      "player-name": "Anamul Haque Bijoy",
+      "player-country": "Bangladesh",
+      "playing-role": "Batter",
+      "rating": 7.9,
+      "batting-style": "Right-handed",
+      "bowling-style": "N/A",
+      "price": "766,000 USD"
+    },
+    {
+      "player-image": "https://i.ibb.co.com/995cbcTH/573-camedia.png",
+      "player-name": "Faheem Ashraf",
+      "player-country": "Pakistan",
+      "playing-role": "All-rounder",
+      "rating": 8.1,
+      "batting-style": "Right-handed",
+      "bowling-style": "Right-arm medium fast",
+      "price": "873,000 USD"
+    },
+    {
+      "player-image": "https://i.ibb.co.com/TD2d1H6N/43489-8144236-updates.webp",
+      "player-name": "Khushdil Shah",
+      "player-country": "Pakistan",
+      "playing-role": "Lower middle order batter / All-rounder",
+      "rating": 7.8,
+      "batting-style": "Right-handed",
+      "bowling-style": "Right-arm medium fast",
+      "price": "983,000 USD"
+    },
+    {
+      "player-image": "https://i.ibb.co.com/bRBh6RZJ/382809-1.webp",
+      "player-name": "Rishad Hossain",
+      "player-country": "Bangladesh",
+      "playing-role": "Bowler",
+      "rating": 7.7,
+      "batting-style": "Right-handed",
+      "bowling-style": "Right-arm leg spin",
+      "price": "232,000 USD"
+    },
+    {
+      "player-image": "https://i.ibb.co.com/9kbgK7Sv/389548-5.webp",
+      "player-name": "Jaker Ali",
+      "player-country": "Bangladesh",
+      "playing-role": "Wicketkeeper-batter",
+      "rating": 7.5,
+      "batting-style": "Right-handed",
+      "bowling-style": "N/A",
+      "price": "483,000 USD"
+    }
+  ]
+  
